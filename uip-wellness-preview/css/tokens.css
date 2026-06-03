@@ -1,0 +1,48 @@
+:root {
+  /* Brand colors — anchored to uipwellness-logo.svg */
+  --color-maroon: #751012;
+  --color-maroon-dark: #5c0d0e;
+  --color-teal: #23515c;
+  --color-teal-dark: #1a3d45;
+  --color-rose: #b48288;
+  --color-cream: #f0ead6;
+  --color-sage: #c2d6c7;
+  --color-gold: #d4b88f;
+  --color-ink: #2a2426;
+  --color-ink-muted: #5a5254;
+  --color-white: #ffffff;
+
+  /* Typography */
+  --font-serif: "Cormorant Garamond", "Georgia", serif;
+  --font-sans: "Source Sans 3", system-ui, sans-serif;
+
+  --text-xs: 0.875rem;
+  --text-sm: 1rem;
+  --text-base: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.75rem;
+  --text-4xl: 3.5rem;
+
+  /* Spacing (8px grid) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --space-7: 6rem;
+
+  /* Layout */
+  --max-width: 72rem;
+  --header-height: 5rem;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 12px;
+
+  /* Effects */
+  --shadow-card: 0 8px 24px rgba(42, 36, 38, 0.06);
+  --shadow-header: 0 1px 0 rgba(42, 36, 38, 0.06);
+  --transition: 0.2s ease;
+}
